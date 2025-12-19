@@ -22,7 +22,7 @@ function App() {
           count is {count}
         </button>
         <p>
-          Jerlin Vanessa-24CB024
+          Kausika-24cb026
         </p>
       </div>
       <p className="read-the-docs">
